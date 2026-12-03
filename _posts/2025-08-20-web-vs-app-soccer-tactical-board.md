@@ -1,6 +1,7 @@
 ---
 title: "Web版とアプリ版どっちがいい？サッカー戦術ボードツール比較【2025年版】"
 date: 2025-08-20
+last_modified_at: 2026-12-03
 categories:
   - サッカー
   - アプリ比較
@@ -14,6 +15,8 @@ tags:
   - PWA
 ---
 
+> 2026年12月3日更新：QuickBoardのリンク・料金・機能と、TACTICAListaの料金を見直しました。この記事はQuickBoardの開発者が執筆しています。
+
 サッカー戦術ボードを選ぶ時、 **Web版（ブラウザ）** と **アプリ版（スマホアプリ）** のどちらが良いのか迷いませんか？今回は両方の特徴を詳しく比較し、どんな人にどちらがおすすめかを解説します。
 
 ## Web版とアプリ版の基本的な違い
@@ -21,7 +24,7 @@ tags:
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 20px; border-radius: 10px; color: white; margin: 20px 0;">
 <h3 style="color: white; margin-top: 0;">🌐 Web版戦術ボード</h3>
 <p>ブラウザ（Safari、Chrome、Firefox等）で動作するツール</p>
-<p><strong>代表例:</strong> <a href="https://aoma23.com/app/quickboard/" style="color: #FFD700;">QuickBoard</a>, <a href="https://tacticalista.com/" style="color: #FFD700;">TACTICALista</a>, Soccer Board</p>
+<p><strong>代表例:</strong> <a href="https://quickboard.aoma23.com/ja/" style="color: #FFD700;">QuickBoard</a>, <a href="https://tacticalista.com/" style="color: #FFD700;">TACTICALista</a>, Soccer Board</p>
 </div>
 
 <div style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); padding: 20px; border-radius: 10px; color: white; margin: 20px 0;">
@@ -185,17 +188,17 @@ tags:
 
 ### 優秀なWeb版ツール
 
-**1. QuickBoard** - [https://aoma23.com/app/quickboard/](https://aoma23.com/app/quickboard/?utm_source=blog&utm_medium=article&utm_campaign=web-vs-app-quickboard)
-- 完全無料・ログイン不要
-- URL共有機能が秀逸
-- 軽快動作
+**1. QuickBoard** - [https://quickboard.aoma23.com/ja/](https://quickboard.aoma23.com/ja/?utm_source=blog&utm_medium=article&utm_campaign=web-vs-app-quickboard)
+- ログインなしで戦術ボードを作成し、静止したボードの配置をURLで共有できます
+- アニメーションは手動で作成・再生できます。保存・共有にはログインが必要です
+- 無料プランの保存はログイン後に3枚まで。Pro（月額480円／年額4,800円）は保存無制限で、画像のAIインポートやAI生成にも対応します（[料金と機能](https://quickboard.aoma23.com/ja/pricing/)）
 - 7言語対応
 
 **2. TACTICALista** - [https://tacticalista.com/](https://tacticalista.com/)
 - PWA対応でアプリライクな動作
 - アニメーション機能
 - クラウド同期
-- 高機能（一部有料）
+- Starterは無料（毎月3プロジェクト、各3シーン）。Basicは月額US$3（プロジェクト数無制限、各15シーン）
 
 **3. Soccer Board**
 - シンプルで軽量
@@ -284,7 +287,7 @@ Web版でありながら、アプリ版の機能を持つハイブリッド技�
 
 ## まとめ
 
-**2025年現在、多くの用途でWeb版が優勢**です。
+**インストールせず作成してすぐ共有したいならWeb版が便利**です。
 
 理由：
 - ✅ 技術進歩でWeb版の機能向上
@@ -293,7 +296,7 @@ Web版でありながら、アプリ版の機能を持つハイブリッド技�
 - ✅ マルチデバイス利用の一般化
 
 特に**QuickBoard**のようなWeb版ツールは：
-- 完全無料
+- ボード作成と静止した盤面のURL共有は無料
 - インストール不要  
 - 優秀な共有機能
 - 軽快動作
@@ -305,7 +308,7 @@ Web版でありながら、アプリ版の機能を持つハイブリッド技�
 ---
 
 **おすすめWeb版戦術ボード：**
-- **QuickBoard**: [https://aoma23.com/app/quickboard/](https://aoma23.com/app/quickboard/?utm_source=blog&utm_medium=article&utm_campaign=web-vs-app-cta)
+- **QuickBoard**: [https://quickboard.aoma23.com/ja/](https://quickboard.aoma23.com/ja/?utm_source=blog&utm_medium=article&utm_campaign=web-vs-app-cta)
 - **TACTICALista**: [https://tacticalista.com/](https://tacticalista.com/)
 
 {% include quickboard-cta.html campaign="web-vs-app-soccer-tactical-board" %}
